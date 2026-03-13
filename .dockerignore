@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+.pytest_cache/
+.venv/
+venv/
+env/
+.git/
+.gitignore
+.vscode/
+.env
+Dockerfile*
+docker-compose*.yml

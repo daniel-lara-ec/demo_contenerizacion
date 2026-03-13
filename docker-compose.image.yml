@@ -1,0 +1,8 @@
+services:
+  app:
+    image: ejemplo_docker-compose
+    container_name: flask_app_image
+    env_file:
+      - .env
+    ports:
+      - "8080:5000"
